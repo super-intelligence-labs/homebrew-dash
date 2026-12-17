@@ -11,7 +11,9 @@ dash-cli doctor
 
 Installation and upgrades are public. Data access requires a Megahit employee account and the corresponding Dash permissions. Approve the login in your browser, then start a new Claude Code or Codex session. The skills command links the bundled skills for detected agents. Skip it if you only use the terminal.
 
-Choose read-only (default) or read/write in the browser within 10 minutes. Read/write enables feedback status updates subject to your Dash permissions. Marking feedback handled sends a Lark group notification.
+Choose read-only (default) or read/write in the browser within 10 minutes. Read/write covers feedback and demo status, editorial qualification and sticker availability within your Dash permissions. It also allows uploading public assets, submitting enabled stickers, creating templates and publishing prompt or tool versions where permitted. For new module changes, approve the current read/write option once and check `dash-cli whoami --json`. Preview with `--dry-run`, then confirm with `--yes`. Demo status, editorial qualification and sticker availability also require `--from PREVIOUS`. For prompt uploads and tool configuration, specify the current `--base` and a release `--note`. Marking feedback handled sends a Lark group notification.
+
+Run `dash-cli schema --json` for commands and `dash-cli whoami --json` for allowed operations. For example, use `dash-cli editorial queue list --section open --json` for pending posts or `dash-cli ai usage stats --json` for month-to-date usage. The modules skill helps agents choose a query or preview a change.
 
 ## Upgrade
 

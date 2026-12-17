@@ -1,9 +1,9 @@
 class DashCli < Formula
   desc "Access Growth Channels and review customer feedback in Dash"
   homepage "https://github.com/super-intelligence-labs/homebrew-dash"
-  url "https://github.com/super-intelligence-labs/homebrew-dash/releases/download/dash-cli-v0.3.3/dash-cli-0.3.3-macos-arm64.tar.gz"
-  version "0.3.3"
-  sha256 "59ba3a00e2716f63b2239c3e55778c75e07b2e752da0cfe02069e9dfa69f7d3d"
+  url "https://github.com/super-intelligence-labs/homebrew-dash/releases/download/dash-cli-v0.4.0/dash-cli-0.4.0-macos-arm64.tar.gz"
+  version "0.4.0"
+  sha256 "3ce8c1f900132ae4093699571031b1fb174433b3a048ab50920fd8b42635bf36"
 
   depends_on arch: :arm64
   depends_on :macos
